@@ -1,0 +1,743 @@
+{
+ "index_intro": "I am writing a book in public, one chapter at a time. Everything published so far is here, grouped by subject.",
+ "index_description": "Essays by Suki Yang on markets, building a company, trust, judgment, work and life, grouped by subject.",
+ "topics": [
+  {
+   "id": "markets",
+   "name": "Markets"
+  },
+  {
+   "id": "building",
+   "name": "Building a Company"
+  },
+  {
+   "id": "trust",
+   "name": "Trust and People"
+  },
+  {
+   "id": "judgment",
+   "name": "Decisions and Judgment"
+  },
+  {
+   "id": "work",
+   "name": "Work and Discipline"
+  },
+  {
+   "id": "life",
+   "name": "Life"
+  }
+ ],
+ "articles": [
+  {
+   "slug": "do-hedge-funds-still-have-a-moat",
+   "title": "Do Hedge Funds Still Have a Moat?",
+   "chapter": null,
+   "date": "2025-09-15",
+   "topic": "markets",
+   "medium": "https://medium.com/@sukiunderwood1/do-hedge-funds-still-have-a-moat-62312a6c65d0",
+   "description": "A trader needs three things: infrastructure, alpha, and capital. There are two kinds of hedge funds. Discretionary funds are driven by human judgment. They…"
+  },
+  {
+   "slug": "crypto-funds-in-2026",
+   "title": "Crypto Funds in 2026",
+   "chapter": null,
+   "date": "2026-01-28",
+   "topic": "markets",
+   "medium": "https://medium.com/@sukiunderwood1/most-crypto-funds-will-die-in-2026-this-is-exactly-what-the-industry-needs-39fc52701eaf",
+   "description": "Why the coming shakeout will separate real asset managers from temporary tourists. I. The Culling Has Already Begun On October 10th, 2025, I was in Tokyo…"
+  },
+  {
+   "slug": "why-i-pass-on-90-of-pitches-in-the-first-5-minutes",
+   "title": "Why I Pass on 90% of Pitches in the First 5 Minutes",
+   "chapter": null,
+   "date": "2026-02-02",
+   "topic": "judgment",
+   "medium": "https://medium.com/@sukiunderwood1/why-i-pass-on-90-of-pitches-in-the-first-5-minutes-d428f135f862",
+   "description": "I know within the first few minutes whether a founder understands how capital moves. Not whether their company is good. Whether they get it. I’ve passed on…"
+  },
+  {
+   "slug": "chapter-zero",
+   "title": "Chapter Zero",
+   "chapter": 0,
+   "date": "2026-03-09",
+   "topic": "life",
+   "medium": "https://medium.com/@sukiunderwood1/chapter-zero-35664c610fa7",
+   "description": "Growing up in China, I checked every single box that existed. That’s how China was in my eyes: you either exceed expectations in a very, very linear way, or…"
+  },
+  {
+   "slug": "the-people-you-meet",
+   "title": "The People You Meet",
+   "chapter": 1,
+   "date": "2026-05-02",
+   "topic": "trust",
+   "medium": "https://medium.com/@sukiunderwood1/chapter-one-the-people-you-meet-d75eeca2282e",
+   "description": "It took me a while to understand myself. When I was younger, I outsourced my sense of self to the world. I looked for validation everywhere : from friends…"
+  },
+  {
+   "slug": "cryptos-gto-era",
+   "title": "Crypto’s GTO Era",
+   "chapter": null,
+   "date": "2026-05-14",
+   "topic": "markets",
+   "medium": "https://medium.com/@sukiunderwood1/cryptos-gto-era-5985ffefbcb5",
+   "description": "The game didn’t end. It got solved. And that is why I am building now. By Suki Yang Anyone who has played serious poker knows there are two ways to win, and…"
+  },
+  {
+   "slug": "why-im-still-building-a-crypto-company-in-2026",
+   "title": "Why I’m Still Building a Crypto Company in 2026",
+   "chapter": null,
+   "date": "2026-06-04",
+   "topic": "building",
+   "medium": "https://medium.com/@sukiunderwood1/why-im-still-building-a-crypto-company-in-2026-55457913f8f6",
+   "description": "It’s been a year since one of my closest friends, Eugene, passed away. Losing someone changes the way you think, and over the past year I’ve found myself…"
+  },
+  {
+   "slug": "your-company-is-you",
+   "title": "Your Company is You.",
+   "chapter": null,
+   "date": "2026-06-05",
+   "topic": "building",
+   "medium": "https://medium.com/@sukiunderwood1/your-company-is-you-9e70ed468858",
+   "description": "Almost a year ago, after our fourth pivot, I found myself wondering whether I had just wasted two years of my life. The product had changed. The market had…"
+  },
+  {
+   "slug": "sweep-the-floors",
+   "title": "Sweep the Floors",
+   "chapter": 3,
+   "date": "2026-07-09",
+   "topic": "work",
+   "medium": "https://medium.com/@sukiunderwood1/chapter-3-sweep-the-floors-b5eab77a3efc",
+   "description": "I was eighteen the year I realized everyone around me was optimizing the wrong thing. My classmates were chasing the third decimal place. 3.85 to 3.91 and…"
+  },
+  {
+   "slug": "learning-rate-is-your-freedom",
+   "title": "Learning Rate is your Freedom",
+   "chapter": 4,
+   "date": "2026-07-09",
+   "topic": "life",
+   "medium": "https://medium.com/@sukiunderwood1/chapter-4-learning-rate-is-your-freedom-66e468306e4f",
+   "description": "When I was a little kid, I watched the movie Braveheart . I don’t remember much of the plot now. What stayed with me was the end: a man about to die, and…"
+  },
+  {
+   "slug": "work-isnt-hours",
+   "title": "Work isn’t Hours",
+   "chapter": 5,
+   "date": "2026-07-10",
+   "topic": "work",
+   "medium": "https://medium.com/@sukiunderwood1/chapter-5-work-isnt-hours-aa4d96b34846",
+   "description": "It’s three-thirty in the afternoon and my work, as far as I can tell, is done: the important calls are made, the decisions that mattered have already been…"
+  },
+  {
+   "slug": "a-small-shrimp-in-a-big-ocean",
+   "title": "A Small Shrimp in a Big Ocean",
+   "chapter": null,
+   "date": "2026-07-11",
+   "topic": "life",
+   "medium": "https://medium.com/@sukiunderwood1/a-small-shrimp-in-a-big-ocean-c387b86cff65",
+   "description": "Yesterday I realized something big for me: I no longer cared about status symbols, about what the outside world thinks of me. There was a version of me who…"
+  },
+  {
+   "slug": "love-is-an-allocation-game",
+   "title": "Love Is an Allocation Game",
+   "chapter": 9,
+   "date": "2026-07-28",
+   "topic": "life",
+   "medium": "https://medium.com/@sukiunderwood1/chapter-9-love-is-an-allocation-game-d974d50036ad",
+   "description": "My sister is asleep in my apartment right now, and the whole place sounds different. Not louder, exactly — she’s a quiet sleeper — but occupied, the way a…"
+  },
+  {
+   "slug": "the-hand-before-the-hand",
+   "title": "The Hand Before the Hand",
+   "chapter": 11,
+   "date": "2026-08-05",
+   "topic": "judgment",
+   "medium": "https://medium.com/@sukiunderwood1/chapter-11-the-hand-before-the-hand-cdb3a4e113b8",
+   "description": "The best hand I ever folded was a pair of queens. At least, that is how I told the story for years. It was a cash game in New York, late enough that the…"
+  },
+  {
+   "slug": "children-live-by-stories",
+   "title": "Children Live by Stories",
+   "chapter": 12,
+   "date": "2026-08-05",
+   "topic": "life",
+   "medium": "https://medium.com/@sukiunderwood1/chapter-12-children-live-by-stories-874f2f4befa2",
+   "description": "Last week I booked a trip that wouldn’t happen for months. Then I bought tickets for something else, planned dinners that hadn’t happened yet, and started…"
+  },
+  {
+   "slug": "the-tunnels",
+   "title": "The Tunnels",
+   "chapter": 13,
+   "date": "2026-08-07",
+   "topic": "life",
+   "medium": "https://medium.com/@sukiunderwood1/chapter-13-the-tunnels-b4db6fcf2ded",
+   "description": "I went to my favorite bar alone. I had wanted to see someone that night, and I didn’t, so I went by myself instead, sat down, and did the thing I do when I…"
+  },
+  {
+   "slug": "nobody-gets-the-whole-position-on-day-one",
+   "title": "Nobody Gets the Whole Position on Day One",
+   "chapter": 15,
+   "date": "2026-08-10",
+   "topic": "trust",
+   "medium": "https://medium.com/@sukiunderwood1/chapter-15-nobody-gets-the-whole-position-on-day-one-ee72a756c1d5",
+   "description": "Somewhere over the Atlantic, in the dead hours of a night flight, the cabin dark except for a few stubborn reading lights, I had my notes app open to a…"
+  },
+  {
+   "slug": "the-last-mile-of-capital",
+   "title": "The Last Mile of Capital",
+   "chapter": 16,
+   "date": "2026-08-11",
+   "topic": "building",
+   "medium": "https://medium.com/@sukiunderwood1/chapter-16-the-last-mile-of-capital-0da04e10f146",
+   "description": "The second visit has no publicist. A few nights ago I went to Gramercy Tavern to eat and drink. I like going there because every time I sit down, the…"
+  },
+  {
+   "slug": "new-to-market",
+   "title": "New to Market",
+   "chapter": 17,
+   "date": "2026-08-16",
+   "topic": "markets",
+   "medium": "https://medium.com/@sukiunderwood1/chapter-17-new-to-market-2fe38ae68866",
+   "description": "In the space of one week, I looked at three apartments, and each time I asked why the place had become available. Each time, I was given the same answer…"
+  },
+  {
+   "slug": "the-slow-half",
+   "title": "The Slow Half",
+   "chapter": 18,
+   "date": "2026-08-19",
+   "topic": "life",
+   "medium": "https://medium.com/@sukiunderwood1/chapter-18-the-slow-half-cbd7158ccfcc",
+   "description": "Ten years, almost to the week, after I first arrived on that campus, I went back on an ordinary August afternoon and climbed onto the bronze lion. It is a…"
+  },
+  {
+   "slug": "the-ticket-is-not-a-contract",
+   "title": "The Ticket Is Not a Contract",
+   "chapter": 19,
+   "date": "2026-08-20",
+   "topic": "judgment",
+   "medium": "https://medium.com/@sukiunderwood1/chapter-19-the-ticket-is-not-a-contract-5e5864efd700",
+   "description": "Twenty minutes into Harry Potter, I decided I had seen enough magic. My sister, beside me, admitted she was not enjoying it either. Then she said the thing…"
+  },
+  {
+   "slug": "the-evidence-ladder",
+   "title": "The Evidence Ladder",
+   "chapter": null,
+   "date": "2026-08-21",
+   "topic": "building",
+   "medium": "https://medium.com/@sukiunderwood1/the-evidence-ladder-39b6c0ee1682",
+   "description": "Most fund pitches have the same shape. Here is the strategy, here is the backtest, here is how much we are raising. The implied claim is that conviction and…"
+  },
+  {
+   "slug": "i-can-just-be",
+   "title": "I Can Just Be",
+   "chapter": 20,
+   "date": "2026-08-25",
+   "topic": "life",
+   "medium": "https://medium.com/@sukiunderwood1/chapter-20-i-can-just-be-65dea98d8daf",
+   "description": "I was thirteen the first time I took a train alone. My parents were worried, which was reasonable, and they also did not have time to take me, which turned…"
+  },
+  {
+   "slug": "marked-at-zero",
+   "title": "Marked at Zero",
+   "chapter": 21,
+   "date": "2026-08-28",
+   "topic": "life",
+   "medium": "https://medium.com/@sukiunderwood1/chapter-21-marked-at-zero-fcffcd23019b",
+   "description": "My sister flew home this morning. She had been staying with me for a month, and we stood in Terminal 4 in matching pink caps, taking selfies in the check-in…"
+  },
+  {
+   "slug": "the-city-is-the-control-group",
+   "title": "The City Is the Control Group",
+   "chapter": 23,
+   "date": "2026-08-30",
+   "topic": "life",
+   "medium": "https://medium.com/@sukiunderwood1/chapter-23-the-city-is-the-control-group-b16642c7f0c5",
+   "description": "There is a bar in Paris I first walked into three months ago. This week I walked in again. The same bartender made my drink both times. He does not remember…"
+  },
+  {
+   "slug": "the-convenient-cause",
+   "title": "The Convenient Cause",
+   "chapter": 24,
+   "date": "2026-09-01",
+   "topic": "judgment",
+   "medium": "https://medium.com/@sukiunderwood1/chapter-24-the-convenient-cause-c4f4146288f0",
+   "description": "At four in the morning in Paris, my phone told me not to leave any place where I had made money. The video had a second rule. If your career improved after…"
+  },
+  {
+   "slug": "a-team-for-one-day",
+   "title": "A Team for One Day",
+   "chapter": 25,
+   "date": "2026-09-11",
+   "topic": "trust",
+   "medium": "https://medium.com/@sukiunderwood1/chapter-25-a-team-for-one-day-93248c6304c3",
+   "description": "I was alone at a winery in Lavaux one morning, which is a fine way to be alone. The terraces went down to the lake in steps. A woman at the next table…"
+  },
+  {
+   "slug": "dont-chase-the-price",
+   "title": "Don’t Chase the Price",
+   "chapter": 26,
+   "date": "2026-10-02",
+   "topic": "building",
+   "medium": "https://medium.com/@sukiunderwood1/chapter-26-dont-chase-the-price-fe4fcf18c935",
+   "description": "On Tuesday afternoon I made a flyer. One page, letter size, for students at Harvard and MIT. Icon’s blue, the square logo from our website, three short…"
+  },
+  {
+   "slug": "i-can-do-it",
+   "title": "I Can Do It",
+   "chapter": 27,
+   "date": "2026-10-02",
+   "topic": "life",
+   "medium": "https://medium.com/@sukiunderwood1/chapter-27-i-can-do-it-3a48f0d05d5f",
+   "description": "When I decided to go to graduate school in America, I could barely speak English. I was an undergraduate at Wuhan University. No one in my family had gone…"
+  },
+  {
+   "slug": "the-job-before-the-job",
+   "title": "The Job Before the Job",
+   "chapter": 28,
+   "date": "2026-10-02",
+   "topic": "work",
+   "medium": "https://medium.com/@sukiunderwood1/chapter-28-the-job-before-the-job-25af61f5b121",
+   "description": "Some mornings I wake up low. Not for a reason I could explain to an investor. Just tired and flat, the kind of morning when the day looks heavy before it…"
+  },
+  {
+   "slug": "scaling-down",
+   "title": "Scaling Down",
+   "chapter": 29,
+   "date": "2026-10-05",
+   "topic": "building",
+   "medium": "https://medium.com/@sukiunderwood1/chapter-29-scaling-down-b08a2b87e853",
+   "description": "In Silicon Valley, a company is allowed to move in one direction. Up. Valuation goes up, revenue goes up, and above all, headcount goes up. The first thing…"
+  },
+  {
+   "slug": "the-prior",
+   "title": "The Prior",
+   "chapter": 30,
+   "date": "2026-10-06",
+   "topic": "trust",
+   "medium": "https://medium.com/@sukiunderwood1/chapter-30-the-prior-eb01740fd268",
+   "description": "Earlier today I was introduced to a young trader so I could hear about his strategies and decide whether they were something I might back. He was quick. He…"
+  },
+  {
+   "slug": "what-only-i-can-do",
+   "title": "What Only I Can Do",
+   "chapter": 31,
+   "date": "2026-10-06",
+   "topic": "building",
+   "medium": "https://medium.com/@sukiunderwood1/chapter-31-what-only-i-can-do-461f2990db97",
+   "description": "This morning I sent a colleague a two-line message. Was he going into the office? If he was, I would go too. He was already on his way, so I went. It is not…"
+  },
+  {
+   "slug": "out-of-sample",
+   "title": "Out of Sample",
+   "chapter": 32,
+   "date": "2026-10-07",
+   "topic": "judgment",
+   "medium": "https://medium.com/@sukiunderwood1/chapter-32-out-of-sample-142906d3c098",
+   "description": "When I hurt my back, many people told me it was a bad time to start a company. You won’t have health insurance, they said. Everything is already uncertain…"
+  },
+  {
+   "slug": "borrowed-belief",
+   "title": "Borrowed Belief",
+   "chapter": 33,
+   "date": "2026-10-07",
+   "topic": "trust",
+   "medium": "https://medium.com/@sukiunderwood1/chapter-33-borrowed-belief-3e555700c879",
+   "description": "This afternoon a restaurateur I know sent me a photograph. In it was one of the most famous CEOs in the world at his restaurant. Of course I know who that…"
+  },
+  {
+   "slug": "the-moat",
+   "title": "The Moat",
+   "chapter": 34,
+   "date": "2026-10-10",
+   "topic": "building",
+   "medium": "https://medium.com/@sukiunderwood1/chapter-34-the-moat-3371415eefd9",
+   "description": "I was writing notes for a talk I’m giving to students who want to become quant researchers, and I wrote a sentence I didn’t expect to write. You used to…"
+  },
+  {
+   "slug": "bedrock",
+   "title": "Bedrock",
+   "chapter": 35,
+   "date": "2026-10-11",
+   "topic": "work",
+   "medium": "https://medium.com/@sukiunderwood1/chapter-35-bedrock-c7d18e44b153",
+   "description": "Two weeks. That was how long I had. I wanted to start a company, and to stay in the country while I did it, I needed to find a job and transfer my visa…"
+  },
+  {
+   "slug": "unclog-the-drain",
+   "title": "Unclog the Drain",
+   "chapter": 36,
+   "date": "2026-10-11",
+   "topic": "work",
+   "medium": "https://medium.com/@sukiunderwood1/chapter-36-unclog-the-drain-78c436dd9bac",
+   "description": "This afternoon the sink clogged. I put my hand in, pulled out what was blocking it, and watched the water go down. Then I stood there feeling far more…"
+  },
+  {
+   "slug": "over-the-rainbow",
+   "title": "Over the Rainbow",
+   "chapter": 37,
+   "date": "2026-10-11",
+   "topic": "life",
+   "medium": "https://medium.com/@sukiunderwood1/chapter-37-over-the-rainbow-6db600c7f7b9",
+   "description": "This afternoon I published a chapter, made miso soup, and felt pleased enough with myself to announce it to anyone who would listen. It had rained all day.…"
+  },
+  {
+   "slug": "the-spread",
+   "title": "The Spread",
+   "chapter": 38,
+   "date": "2026-10-16",
+   "topic": "judgment",
+   "medium": "https://medium.com/@sukiunderwood1/chapter-38-the-spread-d86c84a58dde",
+   "description": "This afternoon I sat across from a founder who sells far better than I do. Her product is in Whole Foods and Sprouts. She talked through how she approaches…"
+  },
+  {
+   "slug": "the-auction-for-smartest",
+   "title": "The Auction for Smartest",
+   "chapter": 39,
+   "date": "2026-10-17",
+   "topic": "work",
+   "medium": "https://medium.com/@sukiunderwood1/chapter-39-the-auction-for-smartest-6155208e867f",
+   "description": "The first slide after my introduction was a QR code. It was October 13, Room 32–144 at MIT, and I asked a room full of students to scan it and bid on fifty…"
+  },
+  {
+   "slug": "stars-are-for-steering",
+   "title": "Stars Are for Steering",
+   "chapter": 40,
+   "date": "2026-10-19",
+   "topic": "work",
+   "medium": "https://medium.com/@sukiunderwood1/chapter-40-stars-are-for-steering-92e3ea548fef",
+   "description": "I came to San Francisco for a couple of weeks, to work from here and see people I hadn’t seen in a while. The flight was delayed an hour, and by the…"
+  },
+  {
+   "slug": "mark-to-market",
+   "title": "Mark to Market",
+   "chapter": 41,
+   "date": "2026-10-20",
+   "topic": "work",
+   "medium": "https://medium.com/@sukiunderwood1/chapter-41-mark-to-market-342216d4d8a3",
+   "description": "In 2020, in the middle of the pandemic, I chose not to take a job. I wanted time to work out what I actually wanted to do, and I have always been willing to…"
+  },
+  {
+   "slug": "everything-is-a-marketplace",
+   "title": "Everything Is a Marketplace",
+   "chapter": 42,
+   "date": "2026-10-21",
+   "topic": "markets",
+   "medium": "https://medium.com/@sukiunderwood1/chapter-42-everything-is-a-marketplace-2d382b436e61",
+   "description": "This week I had a call with a graduate program at MIT about hosting a pair of students on a project. I had booked it thinking of it as a program. What I…"
+  },
+  {
+   "slug": "view-from-the-top",
+   "title": "View From the Top",
+   "chapter": 43,
+   "date": "2026-10-22",
+   "topic": "life",
+   "medium": "https://medium.com/@sukiunderwood1/chapter-43-view-from-the-top-017c528d0a4b",
+   "description": "This morning I published Chapter 42. By evening I had begun to wonder what Chapter 43 might be. I noticed only because the question arrived so promptly…"
+  },
+  {
+   "slug": "how-a-market-is-born",
+   "title": "How a Market Is Born",
+   "chapter": 44,
+   "date": "2026-10-23",
+   "topic": "markets",
+   "medium": "https://medium.com/@sukiunderwood1/chapter-44-how-a-market-is-born-29ca312c324d",
+   "description": "On September 28, Coinbase posted: “Rip packs on your phone. Every pull backed by a real, physical card. Vault it or ship it.” No launch date, no partner, no…"
+  },
+  {
+   "slug": "sell-first",
+   "title": "Sell First",
+   "chapter": 45,
+   "date": "2026-10-26",
+   "topic": "building",
+   "medium": "https://medium.com/@sukiunderwood1/chapter-45-sell-first-f3792f76e7d1",
+   "description": "Over lunch today I opened my notebook to a fresh page and wrote, at the top, Plan 3: the next five years. Plans 1 and 2 were a week old, written in the same…"
+  },
+  {
+   "slug": "read-the-room",
+   "title": "Read the Room",
+   "chapter": 46,
+   "date": "2026-10-27",
+   "topic": "trust",
+   "medium": "https://medium.com/@sukiunderwood1/chapter-46-read-the-room-c4a2684b8832",
+   "description": "One afternoon this week I sat in a store with a roomful of strangers, all of us waiting for our phones to finish copying themselves. The estimate on my…"
+  },
+  {
+   "slug": "earn-the-sun",
+   "title": "Earn the Sun",
+   "chapter": 47,
+   "date": "2026-10-30",
+   "topic": "work",
+   "medium": "https://medium.com/@sukiunderwood1/chapter-47-earn-the-sun-0107cf2ec65b",
+   "description": "This morning I went outside in San Francisco and walked in the sun. I had no destination and no call to take. I just walked, and somewhere along the way I…"
+  },
+  {
+   "slug": "what-does-your-day-look-like",
+   "title": "What Does Your Day Look Like?",
+   "chapter": 48,
+   "date": "2026-10-31",
+   "topic": "building",
+   "medium": "https://medium.com/@sukiunderwood1/chapter-48-what-does-your-day-look-like-929dd3e8cc4b",
+   "description": "People keep asking me what my day looks like. It used to be an easy question. When I started working, my days were coding, modeling and talking with the…"
+  },
+  {
+   "slug": "unpriced",
+   "title": "Unpriced",
+   "chapter": 49,
+   "date": "2026-11-02",
+   "topic": "trust",
+   "medium": "https://medium.com/@sukiunderwood1/chapter-49-unpriced-c1661ccd7f49",
+   "description": "I was about ten when I went with my mother to collect a debt. The man across from us told her the company had no money. My mother’s face turned serious. She…"
+  },
+  {
+   "slug": "the-practitioner",
+   "title": "The Practitioner",
+   "chapter": 50,
+   "date": "2026-11-02",
+   "topic": "work",
+   "medium": "https://medium.com/@sukiunderwood1/chapter-50-the-practitioner-6e1f395770da",
+   "description": "This morning I looked up a word I have used for years without ever quite pinning it down. A practitioner, the dictionary says, is someone actively engaged…"
+  },
+  {
+   "slug": "things-that-stay",
+   "title": "Things That Stay",
+   "chapter": 51,
+   "date": "2026-11-05",
+   "topic": "life",
+   "medium": "https://medium.com/@sukiunderwood1/chapter-51-things-that-stay-89e5a097d38c",
+   "description": "It was past midnight, and the canvas was lying on my stovetop because it was the one clear surface left in the kitchen. The evening had been long and full…"
+  },
+  {
+   "slug": "friction",
+   "title": "Friction",
+   "chapter": 52,
+   "date": "2026-11-06",
+   "topic": "trust",
+   "medium": "https://medium.com/@sukiunderwood1/chapter-52-friction-6178b9a31278",
+   "description": "A founder I had never met messaged me recently. He introduced himself in a line and asked, in the next, whether I could introduce him to investors. I opened…"
+  },
+  {
+   "slug": "nobody-is-coming-now-what",
+   "title": "Nobody Is Coming. Now What?",
+   "chapter": 53,
+   "date": "2026-11-07",
+   "topic": "life",
+   "medium": "https://medium.com/@sukiunderwood1/chapter-53-nobody-is-coming-now-what-2b118e5b234d",
+   "description": "In the version the Brothers Grimm wrote down, a wise woman left off the guest list at a princess’s christening curses the child to prick her finger on a…"
+  },
+  {
+   "slug": "five-oclock",
+   "title": "Five O’Clock",
+   "chapter": 54,
+   "date": "2026-11-07",
+   "topic": "markets",
+   "medium": "https://medium.com/@sukiunderwood1/chapter-54-five-oclock-d61b63cc9725",
+   "description": "The restaurants in New York that everyone wants to get into share a particular cruelty about eight o’clock. Arrive then without a reservation and the host’s…"
+  },
+  {
+   "slug": "face-value",
+   "title": "Face Value",
+   "chapter": 55,
+   "date": "2026-11-07",
+   "topic": "trust",
+   "medium": "https://medium.com/@sukiunderwood1/chapter-55-face-value-7766cbf2649d",
+   "description": "A German woman working in a shop told me recently that, in her experience, Germans are careful with words. They make little small talk and few jokes…"
+  },
+  {
+   "slug": "renting-attention",
+   "title": "Renting Attention",
+   "chapter": 56,
+   "date": "2026-11-07",
+   "topic": "markets",
+   "medium": "https://medium.com/@sukiunderwood1/chapter-56-renting-attention-e6e5f8cb5eb7",
+   "description": "Three years ago I wrote a short essay asking whether it is harder for women to start companies. I reread it recently, mostly to see whether I still agreed…"
+  },
+  {
+   "slug": "make-haste-slowly",
+   "title": "Make Haste Slowly",
+   "chapter": 58,
+   "date": "2026-11-10",
+   "topic": "trust",
+   "medium": "https://medium.com/@sukiunderwood1/chapter-58-make-haste-slowly-d7d54802237d",
+   "description": "Many years ago, when I had my first real idea for a company, I happened to know someone very senior in venture capital, and I did what felt obvious at the…"
+  },
+  {
+   "slug": "most-things-can-wait",
+   "title": "Most Things Can Wait",
+   "chapter": 57,
+   "date": "2026-11-10",
+   "topic": "life",
+   "medium": "https://medium.com/@sukiunderwood1/chapter-57-most-things-can-wait-c581e486c09d",
+   "description": "One morning I woke up and could not open my eyes. I thought I must have scratched my eye in my sleep, because the lid would not lift without a pain so…"
+  },
+  {
+   "slug": "the-electric-rabbit",
+   "title": "The Electric Rabbit",
+   "chapter": 59,
+   "date": "2026-11-10",
+   "topic": "life",
+   "medium": "https://medium.com/@sukiunderwood1/chapter-59-the-electric-rabbit-65afede6ef96",
+   "description": "There were two boxes of company T-shirts in our office that had been there long enough to become furniture. We had designed them ourselves and had them made…"
+  },
+  {
+   "slug": "nobody-wants-it-free",
+   "title": "Nobody Wants It Free",
+   "chapter": 60,
+   "date": "2026-11-10",
+   "topic": "building",
+   "medium": "https://medium.com/@sukiunderwood1/chapter-60-nobody-wants-it-free-b04be30eca9a",
+   "description": "The car ride in the last chapter ended at the gates of Columbia, where I got out with two boxes of company T-shirts and began calling out to the people…"
+  },
+  {
+   "slug": "reasons-to-come-back",
+   "title": "Reasons to Come Back",
+   "chapter": 61,
+   "date": "2026-11-12",
+   "topic": "building",
+   "medium": "https://medium.com/@sukiunderwood1/chapter-61-reasons-to-come-back-450e427c818c",
+   "description": "I left forty dollars at a restaurant where I had eaten nothing. I had arranged to meet a friend there, and after sitting down we decided, before ordering…"
+  },
+  {
+   "slug": "everybody-knows",
+   "title": "Everybody Knows",
+   "chapter": 62,
+   "date": "2026-11-12",
+   "topic": "markets",
+   "medium": "https://medium.com/@sukiunderwood1/chapter-62-everybody-knows-a62bb50ffa6b",
+   "description": "In 2019 I was trading the same asset on two crypto exchanges, and the prices did not agree. The difference was obvious. It did not take a model to find, and…"
+  },
+  {
+   "slug": "a-lucky-guy-well-girl",
+   "title": "A Lucky Guy, Well, Girl",
+   "chapter": 63,
+   "date": "2026-11-13",
+   "topic": "life",
+   "medium": "https://medium.com/@sukiunderwood1/chapter-63-a-lucky-guy-well-girl-d9e92fda6a51",
+   "description": "The piece is called “SUMMER!!!”, in capitals and with three exclamation marks, and the sentence directly beneath the title asks why, after two years, I have…"
+  },
+  {
+   "slug": "seven-times",
+   "title": "Seven Times",
+   "chapter": 64,
+   "date": "2026-11-13",
+   "topic": "judgment",
+   "medium": "https://medium.com/@sukiunderwood1/chapter-64-seven-times-00e23466b5e4",
+   "description": "It was raining a little when I headed home this afternoon, and I had just done something I did not quite believe I would do: I returned a thing I had bought…"
+  },
+  {
+   "slug": "salted-fish-and-dreams",
+   "title": "Salted Fish and Dreams",
+   "chapter": 65,
+   "date": "2026-11-14",
+   "topic": "life",
+   "medium": "https://medium.com/@sukiunderwood1/chapter-65-salted-fish-and-dreams-f87793de6909",
+   "description": "In the photograph I am nineteen, standing barefoot in the surf in Bali, holding one end of a long silver fish while the fisherman beside me holds the other…"
+  },
+  {
+   "slug": "morning-read",
+   "title": "Morning Read",
+   "chapter": 66,
+   "date": "2026-11-14",
+   "topic": "work",
+   "medium": "https://medium.com/@sukiunderwood1/chapter-66-morning-read-d38673ed5245",
+   "description": "On Friday night my mother sent me a voice message, in which she told me that she has become sweeter lately and needs to raise her EQ. She went on to say…"
+  },
+  {
+   "slug": "no-expiry-date",
+   "title": "No Expiry Date",
+   "chapter": 67,
+   "date": "2026-11-15",
+   "topic": "judgment",
+   "medium": "https://medium.com/@sukiunderwood1/chapter-67-no-expiry-date-77d67eb30e3a",
+   "description": "A futures contract is an agreement to buy or sell something on a future day at a price fixed today. Two people who disagree about what gold will cost in…"
+  },
+  {
+   "slug": "the-price-without-the-stock",
+   "title": "The Price Without the Stock",
+   "chapter": 68,
+   "date": "2026-11-15",
+   "topic": "markets",
+   "medium": "https://medium.com/@sukiunderwood1/chapter-68-the-price-without-the-stock-2abc0a6e13ad",
+   "description": "In June 2023 I published my first post on Medium. It was called “Crypto Market, WTH is Going On?” I’d like to report that three years later I have figured…"
+  },
+  {
+   "slug": "theres-no-competition",
+   "title": "There’s No Competition",
+   "chapter": 69,
+   "date": "2026-11-17",
+   "topic": "building",
+   "medium": "https://medium.com/@sukiunderwood1/chapter-69-theres-no-competition-0c4957458da2",
+   "description": "In the years before the university entrance exam I got up at the same hour every morning, whatever state I woke in, and by seven I was at school reading…"
+  },
+  {
+   "slug": "what-would-we-be-without-fear",
+   "title": "What Would We Be Without Fear?",
+   "chapter": 70,
+   "date": "2026-12-05",
+   "topic": "life",
+   "medium": "https://medium.com/@sukiunderwood1/chapter-70-what-would-we-be-without-fear-eb628bea7287",
+   "description": "In The Writing Life, Annie Dillard has a line I have never been able to argue with: “How we spend our days is, of course, how we spend our lives.” I had…"
+  },
+  {
+   "slug": "the-weight-of-a-life",
+   "title": "The Weight of a Life",
+   "chapter": 71,
+   "date": "2026-12-05",
+   "topic": "life",
+   "medium": "https://medium.com/@sukiunderwood1/chapter-71-the-weight-of-a-life-a87bd6baf623",
+   "description": "I started traveling when I was very young, sometimes alone and sometimes with friends, across China at first and later much further, and it was my mother…"
+  },
+  {
+   "slug": "looping",
+   "title": "Looping",
+   "chapter": 72,
+   "date": "2026-12-05",
+   "topic": "work",
+   "medium": "https://medium.com/@sukiunderwood1/chapter-72-looping-1618c2ffd47d",
+   "description": "One morning not long ago I wrote down the day’s list. It had five lines, all of them errands and phone calls, the kind of work that is nobody’s favorite…"
+  },
+  {
+   "slug": "home-cat-wild-cat",
+   "title": "Home Cat, Wild Cat",
+   "chapter": 73,
+   "date": "2026-12-05",
+   "topic": "life",
+   "medium": "https://medium.com/@sukiunderwood1/chapter-73-home-cat-wild-cat-85eb114b5fc2",
+   "description": "A friend of mine has a cat whose days are arranged for it. Its owner looks after it every day, and when the owner has to be away a cat sitter is hired to…"
+  },
+  {
+   "slug": "eighteen-yuan",
+   "title": "Eighteen Yuan",
+   "chapter": 74,
+   "date": "2026-12-08",
+   "topic": "markets",
+   "medium": "https://medium.com/@sukiunderwood1/chapter-74-eighteen-yuan-e716b0299256",
+   "description": "The phone in my hotel room rang by itself, to tell me that the robot had arrived. I opened the door and there it was in the corridor, waiting. I pressed the…"
+  },
+  {
+   "slug": "but-why",
+   "title": "But Why",
+   "chapter": 75,
+   "date": "2026-12-10",
+   "topic": "judgment",
+   "medium": "https://medium.com/@sukiunderwood1/chapter-75-but-why-5a4c7ef46a2c",
+   "description": "In high school I wanted a robot that would run my schedule, so I asked a teacher how to build one, and he told me to forget it and study. I went home…"
+  },
+  {
+   "slug": "flip-a-coin",
+   "title": "Flip a Coin",
+   "chapter": 76,
+   "date": "2026-12-10",
+   "topic": "judgment",
+   "medium": "https://medium.com/@sukiunderwood1/chapter-76-flip-a-coin-3bb534e741cc",
+   "description": "In China these days, people seem to ask for your four letters almost as soon as they have your name. Mine are ENTJ, which I am told makes me the big sister…"
+  },
+  {
+   "slug": "wrong-but-paid",
+   "title": "Wrong, but Paid",
+   "chapter": 77,
+   "date": "2026-12-10",
+   "topic": "markets",
+   "medium": "https://medium.com/@sukiunderwood1/chapter-77-wrong-but-paid-ba142dee86b6",
+   "description": "In the school system I grew up in, a long math problem was graded by its steps. There were points for setting it up and points for choosing the right…"
+  }
+ ]
+}

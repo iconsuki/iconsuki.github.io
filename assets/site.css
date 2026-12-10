@@ -1,0 +1,93 @@
+/* Fonts are hosted on this site so pages render the same everywhere. */
+@font-face { font-family: 'Instrument Sans'; font-style: normal; font-weight: 400; font-display: swap; src: url('/assets/fonts/instrument-sans-latin-ext-400-normal.woff2') format('woff2'); unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+@font-face { font-family: 'Instrument Sans'; font-style: normal; font-weight: 400; font-display: swap; src: url('/assets/fonts/instrument-sans-latin-400-normal.woff2') format('woff2'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+@font-face { font-family: 'Instrument Sans'; font-style: normal; font-weight: 500; font-display: swap; src: url('/assets/fonts/instrument-sans-latin-ext-500-normal.woff2') format('woff2'); unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+@font-face { font-family: 'Instrument Sans'; font-style: normal; font-weight: 500; font-display: swap; src: url('/assets/fonts/instrument-sans-latin-500-normal.woff2') format('woff2'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+@font-face { font-family: 'Newsreader'; font-style: normal; font-weight: 400; font-display: swap; src: url('/assets/fonts/newsreader-latin-ext-400-normal.woff2') format('woff2'); unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+@font-face { font-family: 'Newsreader'; font-style: normal; font-weight: 400; font-display: swap; src: url('/assets/fonts/newsreader-latin-400-normal.woff2') format('woff2'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+@font-face { font-family: 'Newsreader'; font-style: italic; font-weight: 400; font-display: swap; src: url('/assets/fonts/newsreader-latin-ext-400-italic.woff2') format('woff2'); unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+@font-face { font-family: 'Newsreader'; font-style: italic; font-weight: 400; font-display: swap; src: url('/assets/fonts/newsreader-latin-400-italic.woff2') format('woff2'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+@font-face { font-family: 'Newsreader'; font-style: normal; font-weight: 600; font-display: swap; src: url('/assets/fonts/newsreader-latin-ext-600-normal.woff2') format('woff2'); unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+@font-face { font-family: 'Newsreader'; font-style: normal; font-weight: 600; font-display: swap; src: url('/assets/fonts/newsreader-latin-600-normal.woff2') format('woff2'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+@font-face { font-family: 'Newsreader'; font-style: italic; font-weight: 600; font-display: swap; src: url('/assets/fonts/newsreader-latin-ext-600-italic.woff2') format('woff2'); unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+@font-face { font-family: 'Newsreader'; font-style: italic; font-weight: 600; font-display: swap; src: url('/assets/fonts/newsreader-latin-600-italic.woff2') format('woff2'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body {
+  margin: 0;
+  background: #F4F6F8;
+  color: #141B24;
+  font-family: 'Instrument Sans', 'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: inherit; }
+:focus-visible { outline: 2px solid #141B24; outline-offset: 3px; }
+.wrap { max-width: 1000px; margin: 0 auto; padding: 0 24px; }
+.serif { font-family: 'Newsreader', Georgia, 'Times New Roman', 'Songti SC', serif; font-weight: 400; }
+
+/* Header and footer (same as the home page) */
+.top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 32px; padding: 20px 0; }
+.brand { display: inline-flex; align-items: center; min-height: 44px; font-size: 21px; text-decoration: none; }
+.top nav { display: flex; flex-wrap: wrap; align-items: center; gap: 0 28px; }
+.top nav a { display: inline-flex; align-items: center; min-height: 44px; font-size: 14px; text-decoration: none; }
+.top nav a.lang { color: #4F5A68; }
+.top nav a[aria-current="page"] { text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 1px; }
+.brand:hover, .top nav a:hover { text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 1px; }
+@media (max-width: 480px) { .top nav { gap: 0 20px; } }
+.foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; padding: 24px 0 40px; border-top: 1px solid #D3DAE2; font-size: 14px; color: #4F5A68; }
+
+/* Articles index */
+.page-head { padding: 56px 0 56px; display: flex; flex-direction: column; gap: 20px; }
+.page-head h1 { margin: 0; font-size: clamp(46px, 6.4vw, 72px); letter-spacing: -0.02em; line-height: 1.05; }
+.lead { margin: 0; max-width: 560px; font-size: 20px; line-height: 30px; text-wrap: pretty; }
+.topics { display: flex; flex-wrap: wrap; gap: 0 24px; }
+.topics a { display: inline-flex; align-items: center; min-height: 44px; font-size: 14px; color: #4F5A68; text-underline-offset: 4px; text-decoration-thickness: 1px; }
+.topics a:hover { color: #141B24; }
+.block { display: flex; flex-wrap: wrap; gap: 8px 56px; padding: 24px 0 64px; border-top: 1px solid #D3DAE2; scroll-margin-top: 16px; }
+.block > h2 { flex: 0 0 200px; margin: 0; font-size: 25px; line-height: 30px; }
+.block > .body { flex: 1 1 560px; min-width: 0; }
+.titles { list-style: none; margin: -7px 0 0; padding: 0; }
+.titles a { display: inline-block; padding: 7px 0; font-family: 'Newsreader', Georgia, 'Times New Roman', 'Songti SC', serif; font-size: 21px; line-height: 30px; text-decoration: none; }
+.titles a:hover { text-decoration: underline; text-underline-offset: 5px; text-decoration-thickness: 1px; }
+
+/* Reading page */
+.post { max-width: 680px; margin: 0 auto; padding: 40px 0 72px; }
+.back { display: inline-flex; align-items: center; min-height: 44px; font-size: 14px; color: #4F5A68; text-underline-offset: 4px; text-decoration-thickness: 1px; }
+.back:hover { color: #141B24; }
+.post h1 { margin: 20px 0 0; font-size: clamp(38px, 5.6vw, 56px); letter-spacing: -0.02em; line-height: 1.1; text-wrap: balance; }
+.post-meta { margin: 16px 0 0; font-size: 14px; color: #4F5A68; }
+.prose { margin-top: 44px; font-family: 'Newsreader', Georgia, 'Times New Roman', 'Songti SC', serif; font-size: 20px; line-height: 1.65; overflow-wrap: break-word; }
+.prose > :first-child { margin-top: 0; }
+.prose p { margin: 0 0 1.15em; }
+.prose p.lede { font-size: 1.2em; line-height: 1.45; margin-bottom: 1.3em; }
+.prose h2, .prose h3 { margin: 1.9em 0 0.6em; font-family: 'Instrument Sans', 'Helvetica Neue', Arial, sans-serif; font-weight: 500; line-height: 1.3; }
+.prose h2 { font-size: 22px; }
+.prose h3 { font-size: 18px; }
+.prose ul, .prose ol { margin: 0 0 1.15em; padding-left: 1.3em; }
+.prose li { margin: 0 0 0.45em; }
+.prose li > p { margin: 0; }
+.prose blockquote { margin: 1.6em 0; padding: 0 0 0 1.2em; border-left: 1px solid #9AA6B4; font-style: italic; }
+.prose blockquote p:last-child { margin-bottom: 0; }
+.prose strong, .prose b { font-weight: 600; }
+.prose a { text-underline-offset: 3px; text-decoration-thickness: 1px; }
+.prose a:hover { text-decoration-thickness: 2px; }
+.prose figure { margin: 2em 0; }
+.prose img { display: block; max-width: 100%; height: auto; }
+.prose figcaption { margin-top: 10px; font-family: 'Instrument Sans', 'Helvetica Neue', Arial, sans-serif; font-size: 14px; line-height: 1.5; color: #4F5A68; }
+.prose hr { border: 0; margin: 2.2em 0; text-align: center; }
+.prose hr::before { content: "\00B7\00A0\00A0\00B7\00A0\00A0\00B7"; color: #4F5A68; letter-spacing: 0.2em; }
+.prose pre { overflow-x: auto; padding: 16px; background: #E9EDF1; font-size: 15px; line-height: 1.5; }
+.prose code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.82em; }
+.post-nav { display: flex; flex-wrap: wrap; gap: 0 40px; margin-top: 56px; padding-top: 20px; border-top: 1px solid #D3DAE2; }
+.post-nav a { flex: 1 1 180px; min-width: 0; display: flex; flex-direction: column; gap: 2px; padding: 10px 0; text-decoration: none; font-family: 'Newsreader', Georgia, 'Times New Roman', serif; font-size: 19px; line-height: 1.35; }
+.post-nav a span { font-family: 'Instrument Sans', 'Helvetica Neue', Arial, sans-serif; font-size: 14px; color: #4F5A68; }
+.post-nav a:hover { text-decoration: underline; text-underline-offset: 5px; text-decoration-thickness: 1px; }
+.post-nav a:hover span { text-decoration: none; display: inline-block; }
+@media (max-width: 480px) {
+  .prose { font-size: 19px; }
+  .page-head { padding: 40px 0 44px; }
+}
