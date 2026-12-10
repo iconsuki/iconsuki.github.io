@@ -3,7 +3,7 @@
 
 Reads   content/articles.json          (one entry per essay)
         content/articles/<slug>.html   (the essay body, as an HTML fragment)
-Writes  articles/index.html            (every essay, grouped by topic, titles only)
+Writes  articles/index.html            (a block per topic: newest titles, the rest behind "more")
         articles/<slug>/index.html     (one reading page per essay)
 
 Usage:  python3 tools/build.py [--out DIR]
@@ -18,6 +18,7 @@ import os
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://sukiyang.com"
+SHOWN = 5  # titles shown per topic before the "more" link
 
 HEAD = """<!DOCTYPE html>
 <html lang="en">
@@ -105,18 +106,24 @@ def build_index(data, out):
     parts.append('      <h1 class="serif">Articles</h1>\n')
     parts.append(f'      <p class="lead">{esc(data["index_intro"])}</p>\n')
     used = [t for t in data["topics"] if any(a["topic"] == t["id"] for a in arts)]
-    parts.append('      <nav class="topics" aria-label="Topics">\n')
-    for t in used:
-        parts.append(f'        <a href="#{t["id"]}">{esc(t["name"])}</a>\n')
-    parts.append('      </nav>\n    </section>\n')
+    parts.append('    </section>\n\n    <div class="topic-grid">\n')
     for t in used:
         group = sorted((a for a in arts if a["topic"] == t["id"]), key=sort_key, reverse=True)
-        parts.append(f'\n    <section class="block" id="{t["id"]}">\n')
-        parts.append(f'      <h2 class="serif">{esc(t["name"])}</h2>\n')
-        parts.append('      <div class="body">\n        <ul class="titles">\n')
-        for a in group:
+        first, rest = group[:SHOWN], group[SHOWN:]
+        parts.append(f'      <section class="topic" id="{t["id"]}">\n')
+        parts.append(f'        <h2 class="serif">{esc(t["name"])}</h2>\n')
+        parts.append('        <ul class="titles">\n')
+        for a in first:
             parts.append(f'          <li><a href="{esc(a["href"])}">{esc(a["title"])}</a></li>\n')
-        parts.append('        </ul>\n      </div>\n    </section>\n')
+        parts.append('        </ul>\n')
+        if rest:
+            parts.append(f'        <details class="more">\n          <summary>{len(rest)} more</summary>\n')
+            parts.append('          <ul class="titles">\n')
+            for a in rest:
+                parts.append(f'            <li><a href="{esc(a["href"])}">{esc(a["title"])}</a></li>\n')
+            parts.append('          </ul>\n        </details>\n')
+        parts.append('      </section>\n')
+    parts.append('    </div>\n')
     parts.append('  </main>\n')
     parts.append(FOOT.format(year=datetime.date.today().year))
     os.makedirs(os.path.join(out, "articles"), exist_ok=True)
