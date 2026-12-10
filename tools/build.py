@@ -118,7 +118,16 @@ def build_index(data, out):
     parts.append('      <h1 class="serif">Articles</h1>\n')
     parts.append(f'      <p class="lead">{esc(data["index_intro"])}</p>\n')
     used = [t for t in data["topics"] if any(a["topic"] == t["id"] for a in arts)]
-    parts.append('    </section>\n\n    <div class="topic-grid">\n')
+    parts.append('    </section>\n')
+    by_slug = {a["slug"]: a for a in arts}
+    picks = [(by_slug[p["slug"]], p["intro"]) for p in data.get("start_here", []) if p["slug"] in by_slug]
+    if picks:
+        parts.append('\n    <section class="start" aria-labelledby="start-here">\n')
+        parts.append('      <h2 class="serif" id="start-here">Start here</h2>\n      <div class="start-grid">\n')
+        for a, intro in picks:
+            parts.append(f'        <a class="start-item" href="{esc(a["href"])}"><span class="t">{esc(a["title"])}</span><span class="d">{esc(intro)}</span></a>\n')
+        parts.append('      </div>\n    </section>\n')
+    parts.append('\n    <div class="topic-grid">\n')
     for t in used:
         group = sorted((a for a in arts if a["topic"] == t["id"]), key=sort_key, reverse=True)
         first, rest = group[:SHOWN], group[SHOWN:]

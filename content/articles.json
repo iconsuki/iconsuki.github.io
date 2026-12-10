@@ -27,6 +27,20 @@
    "name": "Life"
   }
  ],
+ "start_here": [
+  {
+   "slug": "everybody-knows",
+   "intro": "Why a price gap that looks obvious can stay open, starting from an arbitrage I ran between two exchanges in 2019."
+  },
+  {
+   "slug": "make-haste-slowly",
+   "intro": "Trust as a ledger that neither side can audit, and what an unprepared pitch costs with someone you have just met."
+  },
+  {
+   "slug": "the-moat",
+   "intro": "When anyone can write code and build a product, what is a company's moat, and why would anyone believe one fund over another?"
+  }
+ ],
  "articles": [
   {
    "slug": "do-hedge-funds-still-have-a-moat",
