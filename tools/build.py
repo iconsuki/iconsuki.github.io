@@ -12,6 +12,7 @@ file is listed on the index with a link to its Medium address.
 """
 import argparse
 import datetime
+import hashlib
 import html
 import json
 import os
@@ -35,7 +36,7 @@ HEAD = """<!DOCTYPE html>
   <meta property="og:image" content="{site}/og.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="preload" href="/assets/fonts/newsreader-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="/assets/site.css?v={css_v}">
 </head>
 <body>
 <div class="wrap" id="top">
@@ -62,6 +63,16 @@ FOOT = """
 </body>
 </html>
 """
+
+
+def css_version():
+    # The stylesheet address changes whenever its content does, so a browser
+    # never pairs a new page with an old cached stylesheet.
+    with open(os.path.join(ROOT, "assets", "site.css"), "rb") as f:
+        return hashlib.sha1(f.read()).hexdigest()[:8]
+
+
+CSS_V = css_version()
 
 
 def esc(s):
@@ -100,6 +111,7 @@ def build_index(data, out):
         description=esc(data["index_description"]),
         canonical=f"{SITE}/articles/",
         site=SITE,
+        css_v=CSS_V,
         articles_current=' aria-current="page"',
     )]
     parts.append('\n  <main>\n    <section class="page-head">\n')
@@ -149,6 +161,7 @@ def build_articles(data, out):
             description=esc(a.get("description") or f"{a['title']}, an essay by Suki Yang."),
             canonical=f"{SITE}/articles/{a['slug']}/",
             site=SITE,
+        css_v=CSS_V,
             articles_current="",
         )]
         parts.append('\n  <main>\n    <article class="post">\n')
