@@ -9,6 +9,11 @@ Writes  articles/index.html            (a block per topic: newest titles, the re
 Usage:  python3 tools/build.py [--out DIR]
 Only essays whose "status" is "live" are published. An essay with no body
 file is listed on the index with a link to its Medium address.
+
+View counts: "views" in content/articles.json holds the GoatCounter site code
+and "min_shown". With a code set, each reading page counts its visits and
+shows the number beside the date once it reaches min_shown; below that the
+page shows nothing. With no code, pages carry no counter at all.
 """
 import argparse
 import datetime
@@ -60,19 +65,44 @@ FOOT = """
   </footer>
 
 </div>
-</body>
+{scripts}</body>
 </html>
 """
 
 
-def css_version():
-    # The stylesheet address changes whenever its content does, so a browser
-    # never pairs a new page with an old cached stylesheet.
-    with open(os.path.join(ROOT, "assets", "site.css"), "rb") as f:
+def asset_version(name):
+    # An asset's address changes whenever its content does, so a browser
+    # never pairs a new page with an old cached copy.
+    with open(os.path.join(ROOT, "assets", name), "rb") as f:
         return hashlib.sha1(f.read()).hexdigest()[:8]
 
 
-CSS_V = css_version()
+CSS_V = asset_version("site.css")
+
+
+def view_counter(data, path):
+    """The view-count markup for one reading page: (span for the date line, scripts).
+
+    Both are empty unless content/articles.json names a GoatCounter site.
+    count.js records the visit; views.js reads the page's total and shows it
+    only when it has reached min_shown.
+    """
+    views = data.get("views") or {}
+    code = (views.get("goatcounter") or "").strip()
+    if not code:
+        return "", ""
+    base = f"https://{code}.goatcounter.com"
+    span = '<span id="views" hidden></span>'
+    # The path is fixed here so a visit is always recorded under the page's own
+    # address, whatever is tacked on after it (?v=3, ?utm_source=...).
+    settings = esc(json.dumps({"path": path}))
+    scripts = (
+        f'<script data-goatcounter="{esc(base)}/count" data-goatcounter-settings="{settings}"'
+        f' async src="/assets/count.js?v={asset_version("count.js")}"></script>\n'
+        f'<script defer src="/assets/views.js?v={asset_version("views.js")}" data-counter="{esc(base)}/counter/"'
+        f' data-path="{esc(path)}" data-min="{int(views.get("min_shown", 50))}"></script>\n'
+    )
+    return span, scripts
 
 
 def esc(s):
@@ -146,7 +176,7 @@ def build_index(data, out):
         parts.append('      </section>\n')
     parts.append('    </div>\n')
     parts.append('  </main>\n')
-    parts.append(FOOT.format(year=datetime.date.today().year))
+    parts.append(FOOT.format(year=datetime.date.today().year, scripts=""))
     os.makedirs(os.path.join(out, "articles"), exist_ok=True)
     with open(os.path.join(out, "articles", "index.html"), "w", encoding="utf-8") as f:
         f.write("".join(parts))
@@ -176,8 +206,9 @@ def build_articles(data, out):
         parts.append('\n  <main>\n    <article class="post">\n')
         parts.append(f'      <a class="back" href="/articles/#{a["topic"]}">Articles, {esc(topics[a["topic"]])}</a>\n')
         parts.append(f'      <h1 class="serif">{esc(a["title"])}</h1>\n')
-        if meta:
-            parts.append(f'      <p class="post-meta">{" · ".join(meta)}</p>\n')
+        views_span, scripts = view_counter(data, f"/articles/{a['slug']}/")
+        if meta or views_span:
+            parts.append(f'      <p class="post-meta">{" · ".join(meta)}{views_span}</p>\n')
         parts.append('      <div class="prose">\n')
         parts.append(a["body"].strip() + "\n")
         parts.append('      </div>\n')
@@ -188,7 +219,7 @@ def build_articles(data, out):
             parts.append(f'        <a class="next" href="/articles/{next_a["slug"]}/"><span>Next</span>{esc(next_a["title"])}</a>\n')
         parts.append('        <a class="all" href="/articles/"><span>Everything</span>All articles</a>\n')
         parts.append('      </nav>\n    </article>\n  </main>\n')
-        parts.append(FOOT.format(year=datetime.date.today().year))
+        parts.append(FOOT.format(year=datetime.date.today().year, scripts=scripts))
         d = os.path.join(out, "articles", a["slug"])
         os.makedirs(d, exist_ok=True)
         with open(os.path.join(d, "index.html"), "w", encoding="utf-8") as f:

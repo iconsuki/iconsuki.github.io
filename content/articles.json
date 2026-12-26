@@ -41,6 +41,10 @@
    "intro": "When anyone can write code and build a product, what is a company's moat, and why would anyone believe one fund over another?"
   }
  ],
+ "views": {
+  "goatcounter": "",
+  "min_shown": 50
+ },
  "articles": [
   {
    "slug": "do-hedge-funds-still-have-a-moat",
